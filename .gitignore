@@ -1,0 +1,6 @@
+.gradle/
+build/
+dist/
+.kotlin/
+.DS_Store
+*.log
